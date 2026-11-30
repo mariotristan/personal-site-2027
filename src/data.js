@@ -244,6 +244,10 @@ export const certifications = [
     logo: 'aws',
     items: [
       {
+        name: 'Solutions Architect – Associate',
+        href: 'https://www.credly.com/badges/2d2875fb-4a41-4aaa-9cdf-b51c26f07635/linked_in?t=tpbg9i',
+      },
+      {
         name: 'Cloud Practitioner',
         href: 'https://www.credly.com/badges/611af53c-009f-4249-9ca4-26d8cab18010/public_url',
       },
