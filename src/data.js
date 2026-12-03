@@ -269,6 +269,11 @@ export const certifications = [
     issuer: 'GitHub',
     logo: 'github',
     items: [
+      {
+        name: 'FY27 GitHub Strategic Partner (organizational affiliation)',
+        href: 'https://www.credly.com/badges/90d1cf34-e71a-49b4-8a2a-f7609b05328b/public_url',
+        certification: false,
+      },
       { name: 'GitHub Copilot', href: ms('13D83629CF1BEF00') },
       {
         name: 'Microsoft Pro Badge: GitHub Copilot - Proficient',

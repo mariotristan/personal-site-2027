@@ -11,7 +11,7 @@ const ext = 'target="_blank" rel="noopener noreferrer"';
 initTheme();
 
 // Stats
-const certCount = certifications.reduce((n, g) => n + g.items.length, 0);
+const certCount = certifications.reduce((n, g) => n + g.items.filter((item) => item.certification !== false).length, 0);
 const today = new Date();
 const years = today.getFullYear() - 2005 - (today.getMonth() < 10 ? 1 : 0);
 $('stats').innerHTML = [
