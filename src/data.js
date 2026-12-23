@@ -294,6 +294,22 @@ export const certifications = [
     logo: 'openai',
     items: [
       {
+        name: 'OpenAI Partner Network: Consultative Solutions Practitioner',
+        href: 'https://oaipartnernetwork.credential.net/18ade231-c3c7-4392-b33f-4590e375e4e9',
+      },
+      {
+        name: 'OpenAI Partner Network: ChatGPT Solutions Practitioner',
+        href: 'https://oaipartnernetwork.credential.net/bf5d8065-6565-4261-9b01-9a74226c31a3',
+      },
+      {
+        name: 'OpenAI Partner Network: Codex Solutions Practitioner',
+        href: 'https://oaipartnernetwork.credential.net/55c4bb22-cc38-40df-8f2e-c1e8f572e738',
+      },
+      {
+        name: 'OpenAI Partner Network: Codex Deployment Practitioner',
+        href: 'https://oaipartnernetwork.credential.net/e7440283-3d54-461a-93ea-b5c49d2ea661',
+      },
+      {
         name: 'OpenAI Partner Network: ChatGPT Deployment Practitioner',
         href: 'https://oaipartnernetwork.credential.net/018f7727-0b34-4057-9ab4-37b6ac5dab3b',
       },
