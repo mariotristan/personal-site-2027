@@ -6,7 +6,7 @@ const ext = 'target="_blank" rel="noopener noreferrer"';
 
 initTheme();
 
-document.getElementById('topics').innerHTML = [...aiLearning, aiBooks]
+document.getElementById('topics').innerHTML = [aiBooks, ...aiLearning]
   .map(
     (s) => `<div class="topic reveal">
       <h2>${esc(s.title)}</h2>
