@@ -187,7 +187,7 @@ const observer = new IntersectionObserver(
   { rootMargin: '-40% 0px -55% 0px' },
 );
 navLinks.forEach((a) => {
-  const target = document.querySelector(a.hash);
+  const target = a.hash ? document.querySelector(a.hash) : null;
   if (target) observer.observe(target);
 });
 
