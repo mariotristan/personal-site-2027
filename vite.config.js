@@ -7,7 +7,7 @@ export default defineConfig({
     outDir: 'docs',
     emptyOutDir: true,
     rollupOptions: {
-      input: { main: 'index.html', resume: 'resume.html' },
+      input: { main: 'index.html', resume: 'resume.html', aiLearning: 'ai-learning.html' },
     },
   },
   server: {

@@ -631,3 +631,128 @@ export const resume = {
     },
   ],
 };
+
+// AI learning resources shown on ai-learning.html.
+export const aiLearning = [
+  {
+    title: 'Learn to code',
+    blurb: 'Just enough so the rest makes sense.',
+    items: [
+      { name: 'Automate the Boring Stuff', href: 'https://automatetheboringstuff.com/', source: 'Al Sweigart', summary: 'Python for people who have never coded. The whole book is free online.', level: 'Easy', start: true },
+      { name: 'CS50 Python', href: 'https://cs50.harvard.edu/python/', source: 'Harvard', summary: "Harvard's Python course, with exercises that grade themselves.", level: 'Easy' },
+      { name: 'freeCodeCamp', href: 'https://www.freecodecamp.org/learn', source: 'freeCodeCamp', summary: 'Coding from zero, with practice from the first minute.', level: 'Easy' },
+      { name: 'Learn Git Branching', href: 'https://learngitbranching.js.org/', source: 'Peter Cottle', summary: 'Git explained like a game, in your browser.', level: 'Easy' },
+      { name: 'The Missing Semester', href: 'https://missing.csail.mit.edu/', source: 'MIT', summary: 'The terminal, Git and the tools nobody teaches you.', level: 'Medium' },
+      { name: 'SQLBolt', href: 'https://sqlbolt.com/', source: 'SQLBolt', summary: 'SQL in short lessons with exercises.', level: 'Easy' },
+      { name: 'Select Star SQL', href: 'https://selectstarsql.com/', source: 'Select Star SQL', summary: 'An interactive book to learn SQL by doing.', level: 'Easy' },
+    ],
+  },
+  {
+    title: 'AI basics',
+    blurb: 'What training a model means, and why it gets things wrong.',
+    items: [
+      { name: 'Elements of AI', href: 'https://www.elementsofai.com/', source: 'University of Helsinki and MinnaLearn', summary: "Start here if you don't know any math or code.", level: 'Easy' },
+      { name: 'Machine Learning Crash Course', href: 'https://developers.google.com/machine-learning/crash-course?hl=en', source: 'Google', summary: 'Videos, interactive charts and exercises.', level: 'Medium', start: true },
+      { name: 'Neural networks', href: 'https://www.3blue1brown.com/?topic=neural-networks', source: '3Blue1Brown', summary: 'The visual explanation that finally makes it click.', level: 'Easy' },
+      { name: 'ML for Beginners', href: 'https://github.com/microsoft/ML-For-Beginners', source: 'Microsoft', summary: '12 weeks and 26 lessons of classic machine learning.', level: 'Medium' },
+      { name: 'AI for Beginners', href: 'https://github.com/microsoft/AI-For-Beginners', source: 'Microsoft', summary: '12 weeks and 24 lessons, from the basics to neural networks.', level: 'Medium' },
+      { name: 'Kaggle Learn', href: 'https://www.kaggle.com/learn', source: 'Kaggle', summary: 'Short, practical courses with real data.', level: 'Easy' },
+      { name: 'Practical Deep Learning', href: 'https://course.fast.ai/', source: 'fast.ai', summary: 'You make it work first, then learn why.', level: 'Medium' },
+      { name: 'Deep Learning 6.S191', href: 'https://introtodeeplearning.com/', source: 'MIT', summary: "MIT's introduction to deep learning.", level: 'Hard' },
+      { name: 'Dive into Deep Learning', href: 'https://d2l.ai/', source: 'd2l.ai', summary: 'A full book where you can run every chapter.', level: 'Hard' },
+      { name: 'CS229', href: 'https://cs229.stanford.edu/', source: 'Stanford', summary: 'The theory behind machine learning. Bring your math.', level: 'Hard' },
+    ],
+  },
+  {
+    title: 'Language models',
+    blurb: 'What happens inside ChatGPT, Claude or Gemini.',
+    items: [
+      { name: 'LLM Course', href: 'https://huggingface.co/learn/llm-course/chapter1/1', source: 'Hugging Face', summary: 'Tokens, transformers and how to use open models.', level: 'Medium', start: true },
+      { name: 'The Illustrated Transformer', href: 'https://jalammar.github.io/illustrated-transformer/', source: 'Jay Alammar', summary: 'The transformer explained with drawings. One afternoon.', level: 'Medium' },
+      { name: 'Neural Networks: Zero to Hero', href: 'https://karpathy.ai/zero-to-hero.html', source: 'Andrej Karpathy', summary: 'You build a small GPT line by line.', level: 'Hard' },
+      { name: 'LLMs from Scratch', href: 'https://github.com/rasbt/LLMs-from-scratch', source: 'Sebastian Raschka', summary: 'A ChatGPT-like model, step by step, with code.', level: 'Hard' },
+      { name: 'LLM Course', href: 'https://github.com/mlabonne/llm-course', source: 'Maxime Labonne', summary: 'Study maps and notebooks ready to run.', level: 'Hard' },
+      { name: 'Smol Course', href: 'https://huggingface.co/learn/smol-course/unit0/1', source: 'Hugging Face', summary: 'How to adapt small models to what you need.', level: 'Hard' },
+      { name: 'CS224N', href: 'https://web.stanford.edu/class/cs224n/', source: 'Stanford', summary: "Stanford's class on language and deep learning.", level: 'Hard' },
+      { name: 'CS336', href: 'https://cs336.stanford.edu/', source: 'Stanford', summary: 'Build an entire language model from scratch.', level: 'Hard' },
+    ],
+  },
+  {
+    title: 'Build',
+    blurb: 'Use an existing model to solve something real.',
+    items: [
+      { name: 'Prompt Engineering Guide', href: 'https://www.promptingguide.ai/', source: 'DAIR.AI', summary: 'The main techniques, with examples.', level: 'Easy' },
+      { name: 'Interactive Prompt Tutorial', href: 'https://github.com/anthropics/prompt-eng-interactive-tutorial', source: 'Anthropic', summary: 'Exercises to practice, not just read.', level: 'Easy' },
+      { name: 'Anthropic Courses', href: 'https://anthropic.skilljar.com/', source: 'Anthropic', summary: 'The official course catalog for Claude.', level: 'Easy' },
+      { name: 'Courses for developers', href: 'https://github.com/anthropics/courses', source: 'Anthropic', summary: 'How to call Claude from your own code.', level: 'Medium' },
+      { name: 'Claude Cookbooks', href: 'https://github.com/anthropics/claude-cookbooks', source: 'Anthropic', summary: 'Code recipes ready to copy.', level: 'Medium' },
+      { name: 'OpenAI Academy', href: 'https://academy.openai.com/', source: 'OpenAI', summary: 'Official training from the makers of ChatGPT.', level: 'Easy' },
+      { name: 'Generative AI for Beginners', href: 'https://github.com/microsoft/generative-ai-for-beginners', source: 'Microsoft', summary: '21 lessons to start building with generative AI.', level: 'Medium' },
+      { name: 'Open-Source AI Cookbook', href: 'https://huggingface.co/learn/cookbook/index', source: 'Hugging Face', summary: 'Real examples with open models.', level: 'Medium' },
+      { name: 'FastAPI Tutorial', href: 'https://fastapi.tiangolo.com/tutorial/', source: 'FastAPI', summary: 'Turn your program into something other people can use.', level: 'Medium' },
+    ],
+  },
+  {
+    title: 'Agents',
+    blurb: 'A model with tools, memory and a goal.',
+    items: [
+      { name: 'AI Agents Course', href: 'https://huggingface.co/learn/agents-course/unit0/introduction', source: 'Hugging Face', summary: 'What an agent is made of and how to build your first one.', level: 'Medium', start: true },
+      { name: 'LLM Agents', href: 'https://rdi.berkeley.edu/llm-agents/f24', source: 'UC Berkeley', summary: "Berkeley's 2024 class on language model agents.", level: 'Hard' },
+      { name: 'AI Agents for Beginners', href: 'https://github.com/microsoft/ai-agents-for-beginners', source: 'Microsoft', summary: '18 lessons with code to try.', level: 'Medium' },
+      { name: 'MCP Course', href: 'https://huggingface.co/learn/mcp-course/unit0/introduction', source: 'Hugging Face', summary: 'How to connect an agent to other apps.', level: 'Medium' },
+      { name: 'MCP for Beginners', href: 'https://github.com/microsoft/mcp-for-beginners', source: 'Microsoft', summary: 'MCP with examples in several languages.', level: 'Medium' },
+      { name: 'LangChain Academy', href: 'https://academy.langchain.com/', source: 'LangChain', summary: 'Official LangChain courses for building agents.', level: 'Medium' },
+    ],
+  },
+  {
+    title: 'Ship it',
+    blurb: 'Measure, monitor and fix. What separates a demo from a job.',
+    items: [
+      { name: 'LLM Zoomcamp', href: 'https://github.com/DataTalksClub/llm-zoomcamp', source: 'DataTalksClub', summary: 'Ten weeks to build a complete system.', level: 'Medium', start: true },
+      { name: 'Your AI Product Needs Evals', href: 'https://hamel.dev/blog/posts/evals/', source: 'Hamel Husain', summary: 'The guide to knowing if your AI really works.', level: 'Medium' },
+      { name: 'Evaluation Guidebook', href: 'https://github.com/huggingface/evaluation-guidebook', source: 'Hugging Face', summary: 'Everything about evaluating language models.', level: 'Hard' },
+      { name: 'MLOps Zoomcamp', href: 'https://github.com/DataTalksClub/mlops-zoomcamp', source: 'DataTalksClub', summary: 'Ship a model, monitor it and keep it updated.', level: 'Hard' },
+      { name: 'Made With ML', href: 'https://madewithml.com/', source: 'Anyscale', summary: 'From design to production in a single project.', level: 'Hard' },
+      { name: 'LLM Bootcamp', href: 'https://fullstackdeeplearning.com/llm-bootcamp/', source: 'The Full Stack', summary: 'Best practices for building apps with models.', level: 'Medium' },
+    ],
+  },
+  {
+    title: 'Images, voice and more',
+    blurb: "For when text isn't enough.",
+    items: [
+      { name: 'Audio Course', href: 'https://huggingface.co/learn/audio-course/chapter0/introduction', source: 'Hugging Face', summary: 'Transcribe, classify and generate audio.', level: 'Medium' },
+      { name: 'Diffusion Course', href: 'https://huggingface.co/learn/diffusion-course/unit0/1', source: 'Hugging Face', summary: 'How image models work.', level: 'Hard' },
+      { name: 'Computer Vision Course', href: 'https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome', source: 'Hugging Face', summary: 'Teach a computer to understand images.', level: 'Medium' },
+      { name: 'CS231n', href: 'https://cs231n.stanford.edu/', source: 'Stanford', summary: "Stanford's class on computer vision.", level: 'Hard' },
+      { name: 'Deep RL Course', href: 'https://huggingface.co/learn/deep-rl-course/unit0/introduction', source: 'Hugging Face', summary: 'Train agents that learn by trial and error.', level: 'Hard' },
+    ],
+  },
+];
+
+// Free books, from the Notisma bookshelf (https://notisma.pages.dev/).
+export const aiBooks = {
+  title: 'Free books',
+  blurb: 'Full books you can read online for free.',
+  items: [
+    { name: 'Think Python', href: 'https://allendowney.github.io/ThinkPython/', source: 'Allen B. Downey', summary: 'Your first programming book. Starts from what a program is.', level: 'Easy' },
+    { name: 'Pro Git', href: 'https://git-scm.com/book/en/v2', source: 'Scott Chacon, Ben Straub', summary: 'Save your code, go back when you break it and work with other people.', level: 'Easy' },
+    { name: 'Think Stats', href: 'https://allendowney.github.io/ThinkStats/', source: 'Allen B. Downey', summary: 'Statistics by writing Python, not by memorising formulas.', level: 'Easy' },
+    { name: 'Python Data Science Handbook', href: 'https://jakevdp.github.io/PythonDataScienceHandbook/', source: 'Jake VanderPlas', summary: 'NumPy, pandas, charts and your first models, all in notebooks.', level: 'Medium' },
+    { name: 'Mathematics for Machine Learning', href: 'https://mml-book.github.io/', source: 'Deisenroth, Faisal, Ong', summary: 'The algebra, calculus and probability you need, and nothing else.', level: 'Medium' },
+    { name: 'An Introduction to Statistical Learning', href: 'https://www.statlearning.com/', source: 'James, Witten, Hastie, Tibshirani, Taylor', summary: 'The classic to understand machine learning with few formulas.', level: 'Medium' },
+    { name: 'Neural Networks and Deep Learning', href: 'http://neuralnetworksanddeeplearning.com/', source: 'Michael Nielsen', summary: 'You build a network that reads handwritten digits, step by step.', level: 'Medium' },
+    { name: 'The Little Book of Deep Learning', href: 'https://fleuret.org/francois/lbdl.html', source: 'François Fleuret', summary: 'Everything essential, short and made to be read on your phone.', level: 'Medium' },
+    { name: 'Understanding Deep Learning', href: 'https://udlbook.github.io/udlbook/', source: 'Simon J.D. Prince', summary: 'From simple networks to transformers and diffusion, with drawings.', level: 'Hard' },
+    { name: 'Deep Learning', href: 'https://www.deeplearningbook.org/', source: 'Goodfellow, Bengio, Courville', summary: 'The reference book everyone quotes. Dense, for when you have a base.', level: 'Hard' },
+    { name: 'Natural Language Processing with Python', href: 'https://www.nltk.org/book/', source: 'Bird, Klein, Loper', summary: 'Work with text from Python: count, tag and classify words.', level: 'Medium' },
+    { name: 'Speech and Language Processing', href: 'https://web.stanford.edu/~jurafsky/slp3/', source: 'Jurafsky, Martin', summary: "How machines handle language, up to today's models. From Stanford.", level: 'Hard' },
+    { name: 'Foundations of Computer Vision', href: 'https://visionbook.mit.edu/', source: 'Torralba, Isola, Freeman', summary: 'How a machine learns to see, from light to generated images.', level: 'Hard' },
+    { name: 'Interpretable Machine Learning', href: 'https://christophm.github.io/interpretable-ml-book/', source: 'Christoph Molnar', summary: 'How to explain why a model decided what it decided.', level: 'Medium' },
+    { name: 'Machine Learning Systems', href: 'https://mlsysbook.ai/', source: 'Vijay Janapa Reddi', summary: 'What it takes for a model to run for real, outside a notebook.', level: 'Hard' },
+    { name: 'Reinforcement Learning', href: 'http://incompleteideas.net/book/the-book-2nd.html', source: 'Sutton, Barto', summary: 'Agents that learn by trial and error, by the people who shaped the field.', level: 'Hard' },
+    { name: 'Artificial Intelligence', href: 'https://artint.info/', source: 'Poole, Mackworth', summary: 'The big picture: how to design something that perceives, decides and acts.', level: 'Medium' },
+    { name: 'Algorithms for Decision Making', href: 'https://algorithmsbook.com/', source: 'Kochenderfer, Wheeler, Wray', summary: "How to decide well when you don't know everything.", level: 'Hard' },
+    { name: 'Probabilistic Machine Learning', href: 'https://probml.github.io/pml-book/book1.html', source: 'Kevin P. Murphy', summary: 'Machine learning seen through probability. Huge and very complete.', level: 'Hard' },
+    { name: 'Information Theory, Inference, and Learning Algorithms', href: 'https://www.inference.org.uk/mackay/itila/', source: 'David MacKay', summary: 'What information is and what it has to do with learning.', level: 'Hard' },
+  ],
+};

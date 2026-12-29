@@ -1,4 +1,4 @@
-import{i as o,r as n,d as e,f as t,a as c,c as p,h,j as m,k as $}from"./data-DHgqLlFw.js";const i=a=>document.getElementById(a),l='target="_blank" rel="noopener noreferrer"';o();i("r-title").textContent=n.title;i("r-name").textContent=n.name;i("r-contact").innerHTML=[`<span><a href="mailto:${e(n.email)}">${e(n.email)}</a></span>`,`<span><a href="${e(n.linkedin)}" ${l}>LinkedIn</a></span>`,'<span><a href="https://mariotristan.github.io/personal-site-2027/">mariotristan.github.io</a></span>'].join("");i("r-summary").textContent=n.summary;i("r-highlights").innerHTML=n.highlights.map(a=>`<article class="card"><h4>${e(a.title)}</h4><p>${e(a.summary)}</p></article>`).join("");i("r-roles").innerHTML=n.roles.map(a=>`<article class="card role reveal">
+import{i as o,r as n,e,l as t,j as c,g as p,c as m,d as h,f as $}from"./data-BdJ88qaW.js";const i=a=>document.getElementById(a),l='target="_blank" rel="noopener noreferrer"';o();i("r-title").textContent=n.title;i("r-name").textContent=n.name;i("r-contact").innerHTML=[`<span><a href="mailto:${e(n.email)}">${e(n.email)}</a></span>`,`<span><a href="${e(n.linkedin)}" ${l}>LinkedIn</a></span>`,'<span><a href="https://mariotristan.github.io/personal-site-2027/">mariotristan.github.io</a></span>'].join("");i("r-summary").textContent=n.summary;i("r-highlights").innerHTML=n.highlights.map(a=>`<article class="card"><h4>${e(a.title)}</h4><p>${e(a.summary)}</p></article>`).join("");i("r-roles").innerHTML=n.roles.map(a=>`<article class="card role reveal">
       <span class="tag">${e(a.period)}</span>
       <h3 class="brand-heading">${t(a.logo)} <span>${e(a.title)} · ${e(a.company)}</span></h3>
       <p class="role-intro">${e(a.intro)}</p>
@@ -16,4 +16,4 @@ import{i as o,r as n,d as e,f as t,a as c,c as p,h,j as m,k as $}from"./data-DHg
       <ul class="cert-list">
         ${a.items.map(s=>`<li><a href="${e(s.href)}" ${l}>${e(s.name)}<span aria-hidden="true">↗</span></a></li>`).join("")}
       </ul>
-    </article>`).join("");i("year").textContent=new Date().getFullYear();i("print").addEventListener("click",()=>window.print());h();m();$();
+    </article>`).join("");i("year").textContent=new Date().getFullYear();i("print").addEventListener("click",()=>window.print());m();h();$();
